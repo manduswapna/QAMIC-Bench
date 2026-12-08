@@ -1,0 +1,25 @@
+# Sensitive or large datasets; generated outputs; model weights
+/data/raw/**
+/data/processed/**
+/outputs/**
+/checkpoints/**
+/models/**
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.parquet
+**/test_predictions*.csv
+**/*original_test*predictions*.csv
+**/source_text*.csv
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.log
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!outputs/.gitkeep

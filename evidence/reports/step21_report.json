@@ -1,0 +1,101 @@
+{
+  "project": "QAMIC-Bench",
+  "stage": "Step 21 — Annotator reliability and weight discrimination audit",
+  "created_utc": "2026-11-22T08:30:49.713573+00:00",
+  "status": "COMPLETED",
+  "model_training_performed": false,
+  "original_uli_test_manifest_accessed": false,
+  "recomputed_step18_weights_match_cache": true,
+  "training_derived_reliability_annotators": 17,
+  "unique_weak_annotators": 16,
+  "weak_annotators_without_loo_reliability": 0,
+  "annotator_ids_shared_across_languages": 0,
+  "annotator_ids_shared_across_questions": 17,
+  "weight_policy": {
+    "prior": 0.65,
+    "prior_strength": 20.0,
+    "clip_lower": 0.35,
+    "clip_upper": 0.95,
+    "reference": "strict training votes, leave-one-annotator-out majority only",
+    "pooling_unit": "annotator_id only (as in Steps 18/19)",
+    "unsupported_annotator_policy": "default to 0.65 prior"
+  },
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "question": "q2",
+  "diagnostic_summary": [
+    {
+      "language": "en",
+      "question": "q2",
+      "weak_training_samples": 4812,
+      "unique_weak_annotators": 5,
+      "reliability_matched_rows": 4812,
+      "fallback_prior_rows": 0,
+      "fallback_prior_fraction": 0.0,
+      "support_ge_5_rows": 4812,
+      "support_ge_20_rows": 4812,
+      "mean_support": 303.4511637572735,
+      "median_support": 349.0,
+      "mean_shrunk_reliability": 0.9757714002082128,
+      "mean_adaptive_weight": 0.95,
+      "min_adaptive_weight": 0.95,
+      "max_adaptive_weight": 0.95,
+      "sd_adaptive_weight": 0.0,
+      "unique_weights_rounded_6dp": 1,
+      "upper_cap_equal_rows": 4812,
+      "upper_cap_fraction": 1.0,
+      "lower_cap_hit_rows": 0,
+      "weights_below_fixed_0_5": 0,
+      "weights_above_uniform_1": 0,
+      "unique_text_hashes": 4807
+    },
+    {
+      "language": "ta",
+      "question": "q2",
+      "weak_training_samples": 5107,
+      "unique_weak_annotators": 5,
+      "reliability_matched_rows": 5107,
+      "fallback_prior_rows": 0,
+      "fallback_prior_fraction": 0.0,
+      "support_ge_5_rows": 5107,
+      "support_ge_20_rows": 5107,
+      "mean_support": 515.8829058155472,
+      "median_support": 522.0,
+      "mean_shrunk_reliability": 0.8982346067783366,
+      "mean_adaptive_weight": 0.896704509531016,
+      "min_adaptive_weight": 0.7608695652173914,
+      "max_adaptive_weight": 0.95,
+      "sd_adaptive_weight": 0.07182428607859273,
+      "unique_weights_rounded_6dp": 5,
+      "upper_cap_equal_rows": 1033,
+      "upper_cap_fraction": 0.202271392206775,
+      "lower_cap_hit_rows": 0,
+      "weights_below_fixed_0_5": 0,
+      "weights_above_uniform_1": 0,
+      "unique_text_hashes": 5106
+    }
+  ],
+  "observations": [
+    "en/q2: >=50% weak examples are clipped at 0.95, reducing effective weight discrimination.",
+    "en/q2: at most three unique rounded adaptive weights; quality adaptation is coarse.",
+    "No new training or development-model selection was performed; no new candidate hyperparameters have been proposed.",
+    "The Step 18 estimator is pooled by annotator ID; examine cross-language/task sharing before describing it as language-task specific."
+  ],
+  "input_sha256": {
+    "strict_train": "04cc1db41ce012624d51486d8aa5eede25af358c9c79c69d273ef5901dba9a66",
+    "weak_train": "10111dad7705e4da992b4cd2afa7c174c4d5f97b5fe4808505561bd68ce4c912",
+    "annotations": "20bd38c3db65c722bf67d4451b51ed9e2faa2572f29c4c967f2589efae9d2627",
+    "step14": "dce1e37bd9e77b310d5bd3e57f113393f7cd1365c1fe954dd933cdeda1fd2e4f",
+    "step19": "38f35719039e8b8b170ba40d083434c2e27ad75dfccfb608a2afb71763ddd14f",
+    "step20": "2121e678c8da4b452a16c14e4359b2724c4d58b7b87309ff306366b76101138e"
+  },
+  "limitations": [
+    "Agreement with other provisional annotators is not true label accuracy.",
+    "Most weak samples have a single vote; quality cannot be verified from those samples.",
+    "No development or original Uli test predictions were used to learn weights.",
+    "This is a post-hoc diagnostic of the completed Step 18/19 scheme, not new model validation.",
+    "Small strict internal-development sets remain; no new method is claimed to improve results."
+  ]
+}

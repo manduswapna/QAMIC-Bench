@@ -1,0 +1,3 @@
+Recorded user execution environment (not reverified by this package):
+Python 3.10; PyTorch 2.4.1+cu121; Transformers 4.44.2; NVIDIA Quadro P5200 (16 GB).
+Versions for remaining dependencies may differ: see requirements.txt and lock your own pip freeze.

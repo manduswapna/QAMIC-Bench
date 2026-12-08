@@ -1,0 +1,19 @@
+{
+  "source": "step37_report.json",
+  "python": "3.10.22",
+  "packages": {
+    "torch": "2.4.1+cu121",
+    "transformers": "4.44.2",
+    "tokenizers": "0.19.1",
+    "accelerate": "0.34.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9"
+  },
+  "pytorch_cuda_build": "12.1",
+  "hardware_model": "Quadro P5200 with Max-Q Design",
+  "fully_portable_locked": false
+}

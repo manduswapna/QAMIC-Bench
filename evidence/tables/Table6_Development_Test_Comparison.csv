@@ -1,0 +1,3 @@
+language,method,seed,internal_dev_n,internal_dev_macro_f1,heldout_test_n,heldout_test_macro_f1,dev_minus_test_macro_f1,interpretation
+en,fixed_weak_discount,42,62,0.7839721254355401,1103,0.6505623316964992,0.13340979373904083,"Different subsets; descriptive generalization gap, not paired significance"
+ta,fixed_weak_discount,42,54,0.9365949119373776,1134,0.8310740354535975,0.10552087648378017,"Different subsets; descriptive generalization gap, not paired significance"

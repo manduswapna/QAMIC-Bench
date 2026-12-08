@@ -1,0 +1,9 @@
+name: qamic_full
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+# After conda env create -f environment.yml, run pip install -r requirements.txt.
+# Choose the correct GPU-specific PyTorch wheel before installing model dependencies.

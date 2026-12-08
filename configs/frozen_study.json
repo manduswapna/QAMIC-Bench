@@ -1,0 +1,30 @@
+{
+  "scope": "Text-only Uli Q2, separate English and Tamil models",
+  "training_method": "fixed_weak_discount",
+  "primary_seed": 42,
+  "model": "xlm-roberta-base",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "candidate_methods": [
+    "uniform",
+    "fixed_weak_discount",
+    "train_annotator_adaptive",
+    "question_specific_annotator_adaptive"
+  ],
+  "eligible_test_records": {
+    "en": 1103,
+    "ta": 1134
+  },
+  "original_test_status": "CONSUMED_ONCE: Step 27; DO NOT RE-RUN",
+  "test_reference": "unadjudicated multiannotator strict-majority proxy, not gold",
+  "no_multimodal_or_crosslanguage_transfer_claims": true
+}

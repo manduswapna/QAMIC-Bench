@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this research code, cite the associated Uli source dataset and the eventual QAMIC-Bench manuscript (when finalized)."
+title: "QAMIC-Bench reproducibility code archive"
+type: software
+version: "0.1.0"
+date-released: 2026-11-22

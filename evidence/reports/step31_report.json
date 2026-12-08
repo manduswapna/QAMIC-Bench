@@ -1,0 +1,41 @@
+{
+  "project": "QAMIC-Bench",
+  "stage": "Step31 manuscript contribution finalization and gap roadmap",
+  "status": "COMPLETED_PLANNING_ONLY",
+  "created_utc": "2026-11-22T14:44:10.548863+00:00",
+  "verified_training_runs": 40,
+  "verified_pairwise_tests": 12,
+  "frozen_test_eligible_n": 2237,
+  "supported_claims": 11,
+  "other_claims": 7,
+  "source_files_sha256": {
+    "step29_report": "f388967f920814c1ae53b18915c641e54d8a022a7c879b4a9c579959c6bd7d71",
+    "step29_package": "ddfcc308f12d78ee017a58c45c34717d8660f8d7c75aaa385dd7316f07205dd1",
+    "step30_report": "ac7968f1eba30bc263368acf245c7ad0b8e3b24a09a38bf0f3a1d7579ae88871",
+    "step30_claims": "415994369975281846cb7eb9e9e0cc93b27d7efedaff06c16c1bebc0f3efd746",
+    "step30_assessment": "d6a3583e8e54f3a168fbf5c2968420ff9301e157390a5228c1430acb08fa7563"
+  },
+  "manuscript_scope": "English and Tamil Uli Q2 separately trained text classifiers",
+  "primary_method": "fixed_weak_discount",
+  "primary_seed": 42,
+  "title_proposal": "Assessing Annotator-Reliability Weighting for Gender-Directed Abuse Detection in English and Tamil: A Reproducible Weak-Supervision Study",
+  "contribution_count": 4,
+  "section_count": 11,
+  "mapped_table_count": 6,
+  "mapped_figure_count": 6,
+  "gap_count": 7,
+  "new_model_training": false,
+  "original_test_reopened": false,
+  "test_predictions_read": false,
+  "test_driven_tuning": false,
+  "claims_of_adaptive_superiority": false,
+  "submission_readiness": "MANUSCRIPT_PLANNING_COMPLETED_NOT_SUBMISSION_READY",
+  "outputs": [
+    "step31_final_contributions.csv",
+    "step31_manuscript_outline.csv",
+    "step31_table_figure_placement.csv",
+    "step31_research_gap_roadmap.csv",
+    "Step31_Manuscript_Plan.md",
+    "step31_report.json"
+  ]
+}

@@ -1,0 +1,19 @@
+claim_id,evidence_status,safe_manuscript_claim,supporting_step,qualification_or_gap
+C01,Supported,EDOS benchmark supports a descriptive within-dataset comparison of DistilBERT and classical baselines.,"Step 5, Step 6",Not a multilingual or multimodal finding
+C02,Supported,Uli Q2 experiments use English and Tamil as separate language-specific binary tasks.,Step 19; Step 24; Step 26,Not cross-language transfer; Uli Q2 differs from EDOS sexism
+C03,Supported,Forty development training runs compared four weighting schemes across five matched seeds in each language.,Step 24; Step 29,Exploratory development selection; small reused development sets
+C04,Supported with qualification,Fixed weak-label discount had the highest mean internal-development macro-F1 in both studied languages.,Step 24; Step 25,No statistically significant superiority established
+C05,Supported,All twelve paired seed-level comparisons were nonsignificant after Holm correction.,Step 24; Step 29,Five seeds limit power; nonsignificance is not equivalence
+C06,Supported,The original pooled English adaptive weighting saturated every weak example at weight 0.95.,Step 21,"This describes a weighting limitation, not true annotator reliability"
+C07,Supported,Question-specific reliability increased the diversity of weak-label weights.,Step 22,No corresponding accuracy improvement established
+C08,Supported with qualification,Question-specific adaptive weighting had lower English development macro-F1 than all other methods for all five matched seeds.,Step 23; Step 24,Exploratory development finding; not a new external test result
+C09,Supported,The frozen seed-42 fixed-discount model reached held-out Q2 macro-F1 0.6506 (English) and 0.8311 (Tamil).,Step 25; Step 26; Step 27; Step 29,Strict eligible subset; labels are unadjudicated multiannotator-majority proxies
+C10,Supported,English held-out positive-class recall was 0.4781 with 203 positive-proxy false negatives.,Step 27; Step 28,Conditional on provisional proxy labels; should not be minimized
+C11,Supported with qualification,The held-out performance was lower than the corresponding primary-seed development performance.,Step 19; Step 27; Step 29,Different sample sets and selection history; not a causal proof of overfitting
+C12,Not established,The quality-adaptive method is more accurate than uniform or fixed discount weighting.,Step 24,Observed evidence does not establish superiority
+C13,Not evaluated,"The system generalizes across English, Hindi, and Tamil with validated cross-language transfer.",Step 29 limitations,Hindi Q2 and true cross-language transfer not performed
+C14,Not evaluated,"The system integrates and validates text, image, and audio modalities.",Step 29 limitations,No multimodal fusion experiment
+C15,Not established,Evaluation labels are independently adjudicated expert gold labels.,Step 26; Step 27,"Majority-vote proxy labels, no completed independent expert adjudication"
+C16,Not established,The proposed model is deployment-ready for automated harassment moderation.,Step 28; Step 29,"English false negative rate is high; external validation, harm review and policy assessment absent"
+C17,Partially completed,A human annotation-review queue was constructed as an audit artifact.,Step 8,The queued examples were not independently adjudicated
+C18,Not evaluated,Performance is robust under multilingual distribution shifts or real-world deployment.,Step 29 limitations,No independent external domain or deployment study

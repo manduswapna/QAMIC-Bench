@@ -1,0 +1,314 @@
+[
+  {
+    "step": 6,
+    "file": "stages/step06.py",
+    "source_filename": "QAMIC_Bench_Step6_Complete.py",
+    "source_sha256": "fca192bd21b08c61dcbd8f3a1f30eb489934c73baaf0ad930e24aa23f11c4dc5"
+  },
+  {
+    "step": 6,
+    "file": "notebooks/stages/step06.ipynb",
+    "source_filename": "QAMIC_Bench_Step6_Complete.ipynb",
+    "source_sha256": "0ee280d5b23afc1d32f3b806bf7e66190e5b69eb5f2ce94f65d1ebd5034502d9"
+  },
+  {
+    "step": 7,
+    "file": "stages/step07.py",
+    "source_filename": "QAMIC_Bench_Step7_Complete.py",
+    "source_sha256": "98fa8d7455abf30bfd9898275e29b4f5dfb8ccd44dfcc70f40465e17fcd7c738"
+  },
+  {
+    "step": 7,
+    "file": "notebooks/stages/step07.ipynb",
+    "source_filename": "QAMIC_Bench_Step7_Complete.ipynb",
+    "source_sha256": "624c049b3189d7818712364f426a311b315d36a91fe8a08ebfc01ee5d01e1f99"
+  },
+  {
+    "step": 8,
+    "file": "stages/step08.py",
+    "source_filename": "QAMIC_Bench_Step8_Complete.py",
+    "source_sha256": "2bb5f3f96051bd0fff8fcbe3cd65e80a765ed3d25c619c949e98c5a2633b6b6a"
+  },
+  {
+    "step": 8,
+    "file": "notebooks/stages/step08.ipynb",
+    "source_filename": "QAMIC_Bench_Step8_Complete.ipynb",
+    "source_sha256": "424d1c8e8884e78c28c791823ba54325fc6dfa538b69d7088a31e2410b04d0ad"
+  },
+  {
+    "step": 9,
+    "file": "stages/step09.py",
+    "source_filename": "QAMIC_Bench_Step9_Complete.py",
+    "source_sha256": "c904109ad668dc902890f84a224198b18c2e1daa7c48a6fc6e841b7f8d2ca6e3"
+  },
+  {
+    "step": 9,
+    "file": "notebooks/stages/step09.ipynb",
+    "source_filename": "QAMIC_Bench_Step9_Complete.ipynb",
+    "source_sha256": "8dae06b720196a001cf6dae7400c52fda0b5650f28d24481a7c4f7d0016b522f"
+  },
+  {
+    "step": 10,
+    "file": "stages/step10.py",
+    "source_filename": "QAMIC_Bench_Step10_Corrected_Final.py",
+    "source_sha256": "4ba19b18d2394347591a1f48b32dd89d9fe3921d5d1ce373209935b41491b2c0"
+  },
+  {
+    "step": 10,
+    "file": "notebooks/stages/step10.ipynb",
+    "source_filename": "QAMIC_Bench_Step10_Corrected_Final.ipynb",
+    "source_sha256": "ac2752a0a3af1eac92910ec45ca55b1b3a6089af5ca9d0d97c1daaf61102f2f7"
+  },
+  {
+    "step": 11,
+    "file": "stages/step11.py",
+    "source_filename": "QAMIC_Bench_Step11_Complete.py",
+    "source_sha256": "35253397ceed69583e3226080d11fa4dfd6e860dd7b41751536c88c0a81ac038"
+  },
+  {
+    "step": 11,
+    "file": "notebooks/stages/step11.ipynb",
+    "source_filename": "QAMIC_Bench_Step11_Complete.ipynb",
+    "source_sha256": "755db901fc4fa5b7ed1b4d6f83b57503e4b6ca79d703372e5407e6687ba3d645"
+  },
+  {
+    "step": 12,
+    "file": "stages/step12.py",
+    "source_filename": "QAMIC_Bench_Step12_Complete.py",
+    "source_sha256": "ccc1d1bd0799f1f8e7dcbd91a63593cbc109b81fc3234f0491b556e21b3c3ab6"
+  },
+  {
+    "step": 12,
+    "file": "notebooks/stages/step12.ipynb",
+    "source_filename": "QAMIC_Bench_Step12_Complete.ipynb",
+    "source_sha256": "6c8538e5a5b1c3b70259be395e940ac8803f1f5d4826779c4e9a933ebf2ff247"
+  },
+  {
+    "step": 13,
+    "file": "stages/step13.py",
+    "source_filename": "QAMIC_Bench_Step13_Complete.py",
+    "source_sha256": "1f108c9125c39c8bce7ae3df76e7ba701d0843d2badc8690adcbc420360fc5b4"
+  },
+  {
+    "step": 13,
+    "file": "notebooks/stages/step13.ipynb",
+    "source_filename": "QAMIC_Bench_Step13_Complete.ipynb",
+    "source_sha256": "f28f20b93ab85fdd75980169a2212f17189e2360de4858e26b81b5e5880e8dd8"
+  },
+  {
+    "step": 14,
+    "file": "stages/step14.py",
+    "source_filename": "QAMIC_Bench_Step14_Complete.py",
+    "source_sha256": "eb586e74184bed05f1a7ca762b7d1c81462bfe0b10412593b3f75f5d798b4f9f"
+  },
+  {
+    "step": 14,
+    "file": "notebooks/stages/step14.ipynb",
+    "source_filename": "QAMIC_Bench_Step14_Complete.ipynb",
+    "source_sha256": "7bd7df4d4b0f5d09419a1113ef93d0d3400a6d04668c3b9bcc8646ab7ebcefe7"
+  },
+  {
+    "step": 15,
+    "file": "stages/step15.py",
+    "source_filename": "QAMIC_Bench_Step15_Provenance_Verified.py",
+    "source_sha256": "31c644ac2912f335a3cc71115bbc2845a5301e34779cda13da606aa58bb5fea1"
+  },
+  {
+    "step": 15,
+    "file": "notebooks/stages/step15.ipynb",
+    "source_filename": "QAMIC_Bench_Step15_Provenance_Verified.ipynb",
+    "source_sha256": "6fcb0db5a9448ee49e5e0ceb14df08ed419e7773e6ddb52c84c8baba6f6b8e17"
+  },
+  {
+    "step": 16,
+    "file": "stages/step16.py",
+    "source_filename": "QAMIC_Bench_Step16_Tamil_Q2_No_Approval_Gate.py",
+    "source_sha256": "d0c58077713a9794eff88886b7910b9b46803f8c75e255606b64e55ff5a458f4"
+  },
+  {
+    "step": 16,
+    "file": "notebooks/stages/step16.ipynb",
+    "source_filename": "QAMIC_Bench_Step16_Tamil_Q2_No_Approval_Gate.ipynb",
+    "source_sha256": "391d49464add7036a05abb9e8a27eafa2fe255acc00357355a64f4db0d367dee"
+  },
+  {
+    "step": 17,
+    "file": "stages/step17.py",
+    "source_filename": "QAMIC_Bench_Step17_Complete.py",
+    "source_sha256": "16103a86ddc6217146d3e0a60967fd4e4d3fa47f4801b9ff62027bdc9bb6870c"
+  },
+  {
+    "step": 17,
+    "file": "notebooks/stages/step17.ipynb",
+    "source_filename": "QAMIC_Bench_Step17_Complete.ipynb",
+    "source_sha256": "2009f70aef00996671169b0e3042de78ca5416271baf4dd42a8724937dfb9f12"
+  },
+  {
+    "step": 18,
+    "file": "stages/step18.py",
+    "source_filename": "QAMIC_Bench_Step18_Quality_Weight_Ablation.py",
+    "source_sha256": "5c5272a76fd6dfc73bfc18177ccaa237e09de783b90bffa3bfe64c2d9d33da90"
+  },
+  {
+    "step": 18,
+    "file": "notebooks/stages/step18.ipynb",
+    "source_filename": "QAMIC_Bench_Step18_Quality_Weight_Ablation.ipynb",
+    "source_sha256": "0a53e81cd81b98779c8ae80f52665766926086ecedaca08b126b6e9b7420a63a"
+  },
+  {
+    "step": 19,
+    "file": "stages/step19.py",
+    "source_filename": "QAMIC_Bench_Step19_Repeated_Seeds.py",
+    "source_sha256": "e95b694a0fdfc68dba568395a839747c7e43200850e17d744de41df8db5b1876"
+  },
+  {
+    "step": 19,
+    "file": "notebooks/stages/step19.ipynb",
+    "source_filename": "QAMIC_Bench_Step19_Repeated_Seeds.ipynb",
+    "source_sha256": "c81701b03ae57d7acb31da076d676e35eac8181bb86f13100013c8e18feac932"
+  },
+  {
+    "step": 20,
+    "file": "stages/step20.py",
+    "source_filename": "QAMIC_Bench_Step20_Complete.py",
+    "source_sha256": "c01a22f45a45191f915f7ecedf781ae30246a6117988fd9a47a4350d2ce265f4"
+  },
+  {
+    "step": 20,
+    "file": "notebooks/stages/step20.ipynb",
+    "source_filename": "QAMIC_Bench_Step20_Complete.ipynb",
+    "source_sha256": "695daae0098b573efc9278b7185ba192c3eb48f3a573cedd074ff96aa8cc69a7"
+  },
+  {
+    "step": 21,
+    "file": "stages/step21.py",
+    "source_filename": "QAMIC_Bench_Step21_Complete.py",
+    "source_sha256": "299fafb7dd0d8138e5b9bee14a5470b6a7fcf7eca4c18096bdbdf93926972d86"
+  },
+  {
+    "step": 21,
+    "file": "notebooks/stages/step21.ipynb",
+    "source_filename": "QAMIC_Bench_Step21_Complete.ipynb",
+    "source_sha256": "d712aff849b54b6e87e5af8d851dd795d703a75f6080b2446af5cc7007a370e6"
+  },
+  {
+    "step": 22,
+    "file": "stages/step22.py",
+    "source_filename": "QAMIC_Bench_Step22_Complete.py",
+    "source_sha256": "a3baca13e11c528ce0cc5592fa39b19040e958236af457a0aa3e8f7bda0f9bf2"
+  },
+  {
+    "step": 22,
+    "file": "notebooks/stages/step22.ipynb",
+    "source_filename": "QAMIC_Bench_Step22_Complete.ipynb",
+    "source_sha256": "22cbdde6af82e7bade57f405d66a4ebd0cbc66f8ffc59c0f26a6047d2c3257d1"
+  },
+  {
+    "step": 23,
+    "file": "stages/step23.py",
+    "source_filename": "QAMIC_Bench_Step23_Complete.py",
+    "source_sha256": "0a87b4c1326cc01cec69e10d0f0f49e31cae557c6c6fd2e3b49eb725e0be479e"
+  },
+  {
+    "step": 23,
+    "file": "notebooks/stages/step23.ipynb",
+    "source_filename": "QAMIC_Bench_Step23_Complete.ipynb",
+    "source_sha256": "447a3468af92edb9ad2396a96e53848c4a2c9aad94bf6d2c654db77b390b8593"
+  },
+  {
+    "step": 24,
+    "file": "stages/step24.py",
+    "source_filename": "QAMIC_Bench_Step24_Complete.py",
+    "source_sha256": "3f9b6796e82484036fa386bf2ef00ff1b4bdd68f34fef18896e4bfd34e291621"
+  },
+  {
+    "step": 24,
+    "file": "notebooks/stages/step24.ipynb",
+    "source_filename": "QAMIC_Bench_Step24_Complete.ipynb",
+    "source_sha256": "30211259ba9dbf402a62ba381e8d06477714857ba4bb793479e7f02244099db4"
+  },
+  {
+    "step": 25,
+    "file": "stages/step25.py",
+    "source_filename": "QAMIC_Bench_Step25_Complete.py",
+    "source_sha256": "f02dad92e6514e59097b254f81ac37921a6b7f0a9c949c1d9806a025ce272bbd"
+  },
+  {
+    "step": 25,
+    "file": "notebooks/stages/step25.ipynb",
+    "source_filename": "QAMIC_Bench_Step25_Complete.ipynb",
+    "source_sha256": "497292d7f544d149f6904ff75a045fe5c88eba1afdd2f8988c9051d88d3d7237"
+  },
+  {
+    "step": 26,
+    "file": "stages/step26.py",
+    "source_filename": "QAMIC_Bench_Step26_Complete.py",
+    "source_sha256": "78e1c06c401dfac89581e2e672c7643bca1a278816cc0d76fe51c11eba107ea0"
+  },
+  {
+    "step": 26,
+    "file": "notebooks/stages/step26.ipynb",
+    "source_filename": "QAMIC_Bench_Step26_Complete.ipynb",
+    "source_sha256": "072a8d0d3843117078d511e6e7a971c5e94af4a5d7b0e3f7f34de043f70ee3fa"
+  },
+  {
+    "step": 27,
+    "file": "stages/step27.py",
+    "source_filename": "QAMIC_Bench_Step27_Complete.py",
+    "source_sha256": "2926d08ee2debfa90c36b8b580b17be2342675436e7b28d907d8cb670bd56b42"
+  },
+  {
+    "step": 27,
+    "file": "notebooks/stages/step27.ipynb",
+    "source_filename": "QAMIC_Bench_Step27_Complete.ipynb",
+    "source_sha256": "3749280202fcafa814edb446468eb9442c47b94e2327227257671bfff85b0652"
+  },
+  {
+    "step": 28,
+    "file": "stages/step28.py",
+    "source_filename": "QAMIC_Bench_Step28_Complete.py",
+    "source_sha256": "bb2ec929b87dcca1dee0831450eab8bf06474e640daa10a16a0551fbdbb3c4ae"
+  },
+  {
+    "step": 28,
+    "file": "notebooks/stages/step28.ipynb",
+    "source_filename": "QAMIC_Bench_Step28_Complete.ipynb",
+    "source_sha256": "cae6f2d604f6b0b6e3cf2336c1e907cafa17834513b983dd4a356bb366e8ca8a"
+  },
+  {
+    "step": 29,
+    "file": "stages/step29.py",
+    "source_filename": "QAMIC_Bench_Step29_Complete.py",
+    "source_sha256": "8bf083fabcc1eb6a5652d992bfe3db7a9b7c856b6ce75c00b33d2cbadfe8548a"
+  },
+  {
+    "step": 29,
+    "file": "notebooks/stages/step29.ipynb",
+    "source_filename": "QAMIC_Bench_Step29_Complete.ipynb",
+    "source_sha256": "8f41f6bb13189b6c470ca797473a0101721c5cfcde953743a976e260f2c4cd81"
+  },
+  {
+    "step": 30,
+    "file": "stages/step30.py",
+    "source_filename": "QAMIC_Bench_Step30_Complete.py",
+    "source_sha256": "8c0af7aef0348b9d91664d83930fb9f1c2a7c6e89351c0c1e01eec4ba62dbe0f"
+  },
+  {
+    "step": 30,
+    "file": "notebooks/stages/step30.ipynb",
+    "source_filename": "QAMIC_Bench_Step30_Complete.ipynb",
+    "source_sha256": "ef3790e2074935aaadb33f3cc3f7761702a398684158a73a6e6da8bf4a9854cb"
+  },
+  {
+    "step": 31,
+    "file": "stages/step31.py",
+    "source_filename": "QAMIC_Bench_Step31_Complete.py",
+    "source_sha256": "18a3c111c28e03cf48ab997b93c22945d4087c5b8520f402a12907dee07f5632"
+  },
+  {
+    "step": 31,
+    "file": "notebooks/stages/step31.ipynb",
+    "source_filename": "QAMIC_Bench_Step31_Complete.ipynb",
+    "source_sha256": "e4c3f77ca11576a22045b4e0ce08df39558c261594ebff2e3c7b35cbabfe1dd2"
+  }
+]

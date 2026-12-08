@@ -1,0 +1,7 @@
+{
+  "scope": "Step40 new documentation and utility only; historical 52-source manifest unchanged",
+  "sha256": {
+    "tools/summarize_existing_development_runs.py": "17656afc870bd4c855e24fb8a5df7d1e9242a0e3d2b8aafc39239f9d37e000e8",
+    "docs/STEP40_DEVELOPMENT_REPLAY_VERIFICATION.md": "22e12bbd189eae1f412d462091c5c68361c1855081255ffc699a1110108b49ab"
+  }
+}

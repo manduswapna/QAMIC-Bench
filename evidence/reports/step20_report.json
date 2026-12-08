@@ -1,0 +1,209 @@
+{
+  "project": "QAMIC-Bench",
+  "stage": "Step 20 — Paired multi-seed development statistical analysis",
+  "created_utc": "2026-11-22T08:27:21.281331+00:00",
+  "status": "COMPLETED",
+  "language_tasks": [
+    "en/q2",
+    "ta/q2"
+  ],
+  "runs_audited": 30,
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "regimes": [
+    "uniform",
+    "fixed_weak_discount",
+    "train_annotator_adaptive"
+  ],
+  "model_training_performed": false,
+  "original_uli_test_accessed": false,
+  "input_files_sha256": {
+    "step19_report.json": "38f35719039e8b8b170ba40d083434c2e27ad75dfccfb608a2afb71763ddd14f",
+    "step19_seed_summary.csv": "d3587d1fce1a73f316cf88b23be8241059b7b20a032d88aaf2e835feac18649e",
+    "step19_paired_seed_differences.csv": "843cd2a42eca02b8e9c2d1e3f303b12db5bdc84dbceefdc64ce23fd32d7af117"
+  },
+  "source_protocol_sha256": "3e8c3d324ca4087d98f298dc07bf4530154b8072998a9c96a461e095470a94f1",
+  "summary": [
+    {
+      "language": "en",
+      "regime": "fixed_weak_discount",
+      "n_seeds": 5,
+      "mean_macro_f1": 0.795976432493567,
+      "sd_macro_f1": 0.01137019789071181,
+      "min_macro_f1": 0.7839721254355401,
+      "max_macro_f1": 0.8081575246132209
+    },
+    {
+      "language": "en",
+      "regime": "train_annotator_adaptive",
+      "n_seeds": 5,
+      "mean_macro_f1": 0.781776280114858,
+      "sd_macro_f1": 0.02623073906094371,
+      "min_macro_f1": 0.7383966244725738,
+      "max_macro_f1": 0.8041917886879126
+    },
+    {
+      "language": "en",
+      "regime": "uniform",
+      "n_seeds": 5,
+      "mean_macro_f1": 0.7920804910404933,
+      "sd_macro_f1": 0.03331349914288015,
+      "min_macro_f1": 0.7568627450980392,
+      "max_macro_f1": 0.8430379746835444
+    },
+    {
+      "language": "ta",
+      "regime": "fixed_weak_discount",
+      "n_seeds": 5,
+      "mean_macro_f1": 0.9226112682861688,
+      "sd_macro_f1": 0.025195082493510806,
+      "min_macro_f1": 0.899665551839465,
+      "max_macro_f1": 0.9583333333333333
+    },
+    {
+      "language": "ta",
+      "regime": "train_annotator_adaptive",
+      "n_seeds": 5,
+      "mean_macro_f1": 0.9210964217987178,
+      "sd_macro_f1": 0.016930488779788654,
+      "min_macro_f1": 0.8972211648267987,
+      "max_macro_f1": 0.9383326988960792
+    },
+    {
+      "language": "ta",
+      "regime": "uniform",
+      "n_seeds": 5,
+      "mean_macro_f1": 0.9187761207353441,
+      "sd_macro_f1": 0.03063018974602411,
+      "min_macro_f1": 0.8808823529411764,
+      "max_macro_f1": 0.9583333333333333
+    }
+  ],
+  "paired_tests": [
+    {
+      "language": "en",
+      "method_a": "fixed_weak_discount",
+      "method_b": "uniform",
+      "n_matched_seeds": 5,
+      "mean_paired_difference_a_minus_b": 0.0038959414530738367,
+      "sd_paired_difference": 0.03408663859000976,
+      "paired_t_ci95_lower_descriptive": -0.038428210503924476,
+      "paired_t_ci95_upper_descriptive": 0.04622009341007215,
+      "exact_two_sided_signflip_p": 0.875,
+      "positive_seed_differences": 3,
+      "negative_seed_differences": 2,
+      "ties": 0,
+      "cohens_dz_descriptive": 0.11429526683266662,
+      "all_differences_json": "[-0.0202196633, 0.0358197033, 0.0202196633, 0.0271093803, -0.0434493764]",
+      "holm_adjusted_p_six_tests": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "language": "en",
+      "method_a": "train_annotator_adaptive",
+      "method_b": "uniform",
+      "n_matched_seeds": 5,
+      "mean_paired_difference_a_minus_b": -0.01030421092563516,
+      "sd_paired_difference": 0.029096188518810878,
+      "paired_t_ci95_lower_descriptive": -0.0464319006943924,
+      "paired_t_ci95_upper_descriptive": 0.025823478843122083,
+      "exact_two_sided_signflip_p": 0.5,
+      "positive_seed_differences": 2,
+      "negative_seed_differences": 3,
+      "ties": 0,
+      "cohens_dz_descriptive": -0.3541429805822649,
+      "all_differences_json": "[-0.0256203601, 0.0318539674, 0.0041608351, -0.0184661206, -0.0434493764]",
+      "holm_adjusted_p_six_tests": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "language": "en",
+      "method_a": "train_annotator_adaptive",
+      "method_b": "fixed_weak_discount",
+      "n_matched_seeds": 5,
+      "mean_paired_difference_a_minus_b": -0.014200152378708997,
+      "sd_paired_difference": 0.01851813435154272,
+      "paired_t_ci95_lower_descriptive": -0.037193453116920044,
+      "paired_t_ci95_upper_descriptive": 0.008793148359502052,
+      "exact_two_sided_signflip_p": 0.125,
+      "positive_seed_differences": 0,
+      "negative_seed_differences": 4,
+      "ties": 1,
+      "cohens_dz_descriptive": -0.7668241362297926,
+      "all_differences_json": "[-0.0054006969, -0.0039657359, -0.0160588281, -0.045575501, 0.0]",
+      "holm_adjusted_p_six_tests": 0.75,
+      "significant_holm_0_05": false
+    },
+    {
+      "language": "ta",
+      "method_a": "fixed_weak_discount",
+      "method_b": "uniform",
+      "n_matched_seeds": 5,
+      "mean_paired_difference_a_minus_b": 0.003835147550824658,
+      "sd_paired_difference": 0.02518710989407814,
+      "paired_t_ci95_lower_descriptive": -0.02743878002345405,
+      "paired_t_ci95_upper_descriptive": 0.03510907512510337,
+      "exact_two_sided_signflip_p": 0.75,
+      "positive_seed_differences": 3,
+      "negative_seed_differences": 1,
+      "ties": 1,
+      "cohens_dz_descriptive": 0.15226628092516314,
+      "all_differences_json": "[0.0199282453, 0.0191314406, 0.0187831989, 0.0, -0.0386671471]",
+      "holm_adjusted_p_six_tests": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "language": "ta",
+      "method_a": "train_annotator_adaptive",
+      "method_b": "uniform",
+      "n_matched_seeds": 5,
+      "mean_paired_difference_a_minus_b": 0.0023203010633736643,
+      "sd_paired_difference": 0.03270611732610043,
+      "paired_t_ci95_lower_descriptive": -0.038289707341473675,
+      "paired_t_ci95_upper_descriptive": 0.042930309468221,
+      "exact_two_sided_signflip_p": 1.0,
+      "positive_seed_differences": 3,
+      "negative_seed_differences": 2,
+      "ties": 0,
+      "cohens_dz_descriptive": 0.07094394728175199,
+      "all_differences_json": "[0.0216660322, 0.0369293601, 0.0163388119, -0.0416666667, -0.0216660322]",
+      "holm_adjusted_p_six_tests": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "language": "ta",
+      "method_a": "train_annotator_adaptive",
+      "method_b": "fixed_weak_discount",
+      "n_matched_seeds": 5,
+      "mean_paired_difference_a_minus_b": -0.0015148464874509937,
+      "sd_paired_difference": 0.024183858694520288,
+      "paired_t_ci95_lower_descriptive": -0.03154307316608398,
+      "paired_t_ci95_upper_descriptive": 0.02851338019118199,
+      "exact_two_sided_signflip_p": 0.875,
+      "positive_seed_differences": 3,
+      "negative_seed_differences": 2,
+      "ties": 0,
+      "cohens_dz_descriptive": -0.06263874208768165,
+      "all_differences_json": "[0.001737787, 0.0177979195, -0.002444387, -0.0416666667, 0.0170011148]",
+      "holm_adjusted_p_six_tests": 1.0,
+      "significant_holm_0_05": false
+    }
+  ],
+  "hypothesis_test": "exact two-sided matched-seed sign-flip permutation test; 32 assignments per language/comparison",
+  "multiple_testing": "Holm family-wise correction across six planned comparisons",
+  "confidence_intervals": "paired t interval on five seed differences; descriptive, small-n",
+  "research_qualification": [
+    "Five seeds are not five independent datasets; independence/generalization is not established.",
+    "The same small 62 English and 54 Tamil development examples were reused across runs.",
+    "Checkpoint selection based on development metrics makes downstream development contrasts exploratory.",
+    "Minimal attainable two-sided exact sign-flip p for five nonzero seed pairs is 0.0625.",
+    "The single-annotator weak labels and strict majority labels are not adjudicated gold.",
+    "No evidence of quality-adaptive superiority should be claimed without supported results.",
+    "This is task-specific training within each language, not cross-language transfer or multimodal assessment."
+  ]
+}

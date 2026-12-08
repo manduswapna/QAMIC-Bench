@@ -1,0 +1,93 @@
+{
+  "project": "QAMIC-Bench",
+  "stage": "Step27 one-time frozen original Uli Q2 held-out evaluation",
+  "status": "COMPLETED",
+  "created_utc": "2026-11-22T14:22:13.700457+00:00",
+  "test_records_evaluated": 2237,
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "frozen_method": "fixed_weak_discount",
+  "seed": 42,
+  "pretest_commitment_sha256": "1004167cbc326c9480dff35eceb2f6315ba03947a65c8d4671efeca729ab18da",
+  "step26_protocol_sha256": "98078b7a405c5cddfcc541575a4e2013d753a78448963d800018f5b8beb47e65",
+  "per_language": [
+    {
+      "language": "en",
+      "question": "q2",
+      "status": "COMPLETED",
+      "n_eligible": 1103,
+      "positive_proxy_reference_count": 389,
+      "negative_proxy_reference_count": 714,
+      "accuracy": 0.6953762466001813,
+      "macro_f1": 0.6505623316964992,
+      "positive_precision": 0.5830721003134797,
+      "positive_recall": 0.4781491002570694,
+      "positive_f1": 0.5254237288135594,
+      "confusion_matrix_labels_0_1": [
+        [
+          581,
+          133
+        ],
+        [
+          203,
+          186
+        ]
+      ],
+      "bootstrap_macro_f1_95_percentile_ci": [
+        0.620968613200497,
+        0.6791556481691466
+      ],
+      "bootstrap_repetitions": 5000,
+      "prediction_csv_sha256": "e4e1d9b6fd919182412363e33cfca32f9f992d54dde074416c1c080c99f5a529",
+      "selected_model_sha256": "9a8c58bf57bba2d0cc9378c52466aaefc5d76085d67b8ae67d78a197a82cfb53",
+      "pretest_commitment_sha256": "1004167cbc326c9480dff35eceb2f6315ba03947a65c8d4671efeca729ab18da",
+      "evaluation_reference": "Unadjudicated multiannotator majority, not gold",
+      "test_predictions_used_for_tuning": false,
+      "created_utc": "2026-11-22T14:21:53.999077+00:00"
+    },
+    {
+      "language": "ta",
+      "question": "q2",
+      "status": "COMPLETED",
+      "n_eligible": 1134,
+      "positive_proxy_reference_count": 647,
+      "negative_proxy_reference_count": 487,
+      "accuracy": 0.8350970017636684,
+      "macro_f1": 0.8310740354535975,
+      "positive_precision": 0.8474320241691843,
+      "positive_recall": 0.8670788253477589,
+      "positive_f1": 0.8571428571428571,
+      "confusion_matrix_labels_0_1": [
+        [
+          386,
+          101
+        ],
+        [
+          86,
+          561
+        ]
+      ],
+      "bootstrap_macro_f1_95_percentile_ci": [
+        0.8077394303249099,
+        0.8520543237532775
+      ],
+      "bootstrap_repetitions": 5000,
+      "prediction_csv_sha256": "570cfc160bc48b2f7f72c99abaad930b3b0b70bf031f06b1b4350304e2f6a7b4",
+      "selected_model_sha256": "4af2df51b489814ace5f8d06471cab4e9c29107c1369bf1a2b86f6073e9bfb16",
+      "pretest_commitment_sha256": "1004167cbc326c9480dff35eceb2f6315ba03947a65c8d4671efeca729ab18da",
+      "evaluation_reference": "Unadjudicated multiannotator majority, not gold",
+      "test_predictions_used_for_tuning": false,
+      "created_utc": "2026-11-22T14:22:13.421316+00:00"
+    }
+  ],
+  "no_training_or_test_tuning": true,
+  "test_reference": "unadjudicated multiannotator majority (not gold)",
+  "limitations": [
+    "Eligible Q2 test is a strict subset; results do not represent excluded examples.",
+    "Uli Q2 is distinct from EDOS sexism; these are not cross-language transfer experiments.",
+    "Only seed-42 preselected checkpoints evaluated; internal-development model selection was exploratory.",
+    "Bootstrap intervals quantify test-sample variability conditional on a fixed model, not seed uncertainty."
+  ]
+}

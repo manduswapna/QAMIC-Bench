@@ -1,0 +1,8 @@
+QAMIC-Bench GitHub release candidate
+
+This archive is an exact export of eligible locally STAGED Git blobs.
+It is NOT evidence of a public GitHub publication.
+
+Before public release: confirm AUTHORS in CITATION.cff, approve LICENSE and rights, and review the full contents.
+The Uli original test was used once; do not rerun it for tuning.
+Only one English seed-42 replay had a verified matching saved checkpoint; no claim of full 40-run replication.

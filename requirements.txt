@@ -1,0 +1,21 @@
+# Historical dependency ranges of the original research notebook.
+numpy>=1.24,<3
+pandas>=2.0,<3
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+requests>=2.31
+beautifulsoup4>=4.12
+gdown>=5.0
+Pillow>=10
+imagehash>=4.3
+tqdm>=4.65
+nbformat>=5.9
+jupyterlab>=4.0
+torch>=2.2
+transformers>=4.40,<5
+sentencepiece>=0.1.99
+protobuf>=4
+openpyxl>=3.1
+# GPU torch CUDA wheels must be selected separately per hardware (see README).

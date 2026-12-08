@@ -1,0 +1,54 @@
+{
+  "project": "QAMIC-Bench",
+  "stage": "Step 25 — Research evidence freeze and test-readiness audit",
+  "created_utc": "2026-11-22T13:55:21.393160+00:00",
+  "status": "COMPLETED_WITH_PRIMARY_CHECKPOINTS",
+  "evidence_verified": true,
+  "run_records_verified": 40,
+  "paired_comparisons_verified": 12,
+  "selected_primary_model_artifacts_available": true,
+  "missing_primary_model_artifacts": [],
+  "primary_seed": 42,
+  "selection": [
+    {
+      "language": "en",
+      "question": "q2",
+      "selected_method": "fixed_weak_discount",
+      "mean_development_macro_f1": 0.795976432493567,
+      "runner_up_method": "uniform",
+      "selection_reason": "highest five-seed mean strict-internal-development macro-F1",
+      "operational_primary_seed": 42,
+      "seed_policy": "fixed seed 42 for a single deployment artifact; no best-seed cherry-picking",
+      "threshold_policy": "argmax logits, no test-tuned threshold",
+      "checkpoint_policy": "saved best internal-dev epoch for the fixed method and seed 42"
+    },
+    {
+      "language": "ta",
+      "question": "q2",
+      "selected_method": "fixed_weak_discount",
+      "mean_development_macro_f1": 0.9226112682861686,
+      "runner_up_method": "train_annotator_adaptive",
+      "selection_reason": "highest five-seed mean strict-internal-development macro-F1",
+      "operational_primary_seed": 42,
+      "seed_policy": "fixed seed 42 for a single deployment artifact; no best-seed cherry-picking",
+      "threshold_policy": "argmax logits, no test-tuned threshold",
+      "checkpoint_policy": "saved best internal-dev epoch for the fixed method and seed 42"
+    }
+  ],
+  "checkpoint_inventory_counts": {
+    "verified_run_result_records": 40,
+    "present_best_model_weights": 40,
+    "total_expected_runs": 40
+  },
+  "frozen_decision_lock_sha256": "8e674abf3e05135f8878e0d7fcb2082d9660f63d624594541339effbf47a8d39",
+  "original_uli_test_accessed": false,
+  "model_training_performed": false,
+  "manual_approval_gate_required": false,
+  "next_action": "Proceed to separate fully specified frozen evaluation preparation; do not access test before checking label semantics and split protocol.",
+  "limitations": [
+    "Single-annotator and majority votes are not independently adjudicated gold",
+    "Small repeatedly used internal development partitions; comparisons exploratory",
+    "No cross-language transfer, Hindi Q2, multimodal task, or unseen external validation",
+    "No adaptive method demonstrated superiority; all 12 Holm-adjusted results nonsignificant"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "project": "QAMIC-Bench",
+  "stage": "Step 26 — Frozen original-test metadata and checkpoint integrity audit",
+  "status": "COMPLETED_PROTOCOL_READY",
+  "created_utc": "2026-11-22T14:05:17.451147+00:00",
+  "step25_lock_sha256": "8e674abf3e05135f8878e0d7fcb2082d9660f63d624594541339effbf47a8d39",
+  "step26_protocol_sha256": "98078b7a405c5cddfcc541575a4e2013d753a78448963d800018f5b8beb47e65",
+  "split_integrity_verified": true,
+  "question_semantics_verified": true,
+  "primary_checkpoints_verified": true,
+  "test_eligibility_metadata": [
+    {
+      "language": "en",
+      "question": "q2",
+      "source_test_rows": 1107,
+      "strict_multiannotator_eligible_rows": 1103,
+      "noneligible_or_quarantined_rows": 4,
+      "distinct_eligible_hashes": 1103,
+      "quarantined_source_test_rows": 4,
+      "eligible_mean_binary_vote_count": 3.0
+    },
+    {
+      "language": "ta",
+      "question": "q2",
+      "source_test_rows": 1135,
+      "strict_multiannotator_eligible_rows": 1134,
+      "noneligible_or_quarantined_rows": 1,
+      "distinct_eligible_hashes": 1134,
+      "quarantined_source_test_rows": 1,
+      "eligible_mean_binary_vote_count": 3.083774250440917
+    }
+  ],
+  "cross_source_text_hash_overlap_groups": 7,
+  "cross_source_overlap_records_quarantined": 48,
+  "source_test_labels_loaded": false,
+  "source_test_texts_parsed": false,
+  "model_training_performed": false,
+  "test_inference_performed": false,
+  "manual_approval_required": false,
+  "official_q2_definition": "Is the post gendered abuse when directed at a person of marginalized gender and sexuality?",
+  "eligible_test_reference": "Strict unadjudicated multiannotator majority (not gold)",
+  "inputs_sha256": {
+    "step25_lock": "8e674abf3e05135f8878e0d7fcb2082d9660f63d624594541339effbf47a8d39",
+    "step25_inventory": "66c86704fcead3d337111267d9620c45e70ebebd68fee8ac4c205f7f9475e295",
+    "assignments": "4474f83ef9f86a14d8912d84f7c405ee2bf4f005e888dec38397e044ae1e7aee",
+    "samples": "9882986d7de98766419ab6dbb723a2547f5a1d61be387539dfb5d2f27aa9f7b9"
+  },
+  "next_action": "Step27 frozen one-time inference, only after confirming no changes to this locked protocol."
+}

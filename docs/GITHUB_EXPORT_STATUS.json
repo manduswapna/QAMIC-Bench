@@ -1,0 +1,30 @@
+{
+  "title": "QAMIC-Bench GitHub staged-source export",
+  "created_utc": "2026-12-08T17:55:03.897712+00:00",
+  "files_in_zip": 122,
+  "historical_source_hashes_verified": 52,
+  "evidence_checks": {
+    "step23_report.json": {
+      "working_tree_original_sha256_verified": true,
+      "staged_json_semantically_equal": true,
+      "staged_sha256": "d58194237e9423f31d9d5082277b7efa83530cb9ce2cc582eb7f8e5fc803d71b"
+    },
+    "step24_report.json": {
+      "working_tree_original_sha256_verified": true,
+      "staged_json_semantically_equal": true,
+      "staged_sha256": "d8c5e33dc856c9a533940ddb9cf3f0332c10462ba709433c39fe306cb3fb012a"
+    }
+  },
+  "excluded_paths": [],
+  "warnings": [],
+  "publication_blockers": [
+    "CITATION.cff author list unconfirmed",
+    "Software license missing; verify ownership before selecting one",
+    "Human staged-file privacy / third-party IP approval required before public publication"
+  ],
+  "license_present": false,
+  "citation_authors_present": false,
+  "committed": false,
+  "pushed": false,
+  "scope": "Current local Git index; not all files in the Windows folder; no raw datasets, checkpoints, or untracked files"
+}
